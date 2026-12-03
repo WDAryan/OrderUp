@@ -1,0 +1,16 @@
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build output, dependencies, and logs
+**/target/
+**/node_modules/
+**/dist/
+**/*.log
+
+# The source report contains identifying author metadata; publish only its sanitized copy.
+/SMARTCANTEEN.docx

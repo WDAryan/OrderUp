@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run OrderUp Backend",
+			"type": "shell",
+			"command": "Set-Location .\\backend; .\\run-local.ps1",
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
